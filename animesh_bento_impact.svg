@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Animesh Ghosh Bento Highlights">
+  <title>Animesh Ghosh — Engineering &amp; Recognition Bento</title>
+  <defs>
+    <linearGradient id="cardSurf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="cyanLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="coralLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1: Engineering -->
+  <g transform="translate(0, 6)">
+    <rect width="285" height="218" rx="16" fill="url(#cardSurf)" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="24" y="0" width="90" height="3" rx="1.5" fill="url(#cyanLine)"/>
+    <circle cx="32" cy="36" r="5" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="48" y="40" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#22d3ee">ARCHITECTURE</text>
+    <text x="24" y="88" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#f8fafc">Full-Stack &amp; AI</text>
+    <text x="24" y="122" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#94a3b8">Next.js, React, Django &amp; Node.js</text>
+    <text x="24" y="144" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#94a3b8">REST APIs, Webhooks &amp; Gemini AI</text>
+    <rect x="24" y="170" width="128" height="26" rx="6" fill="#082f49" stroke="#0e7490" stroke-width="1"/>
+    <text x="88" y="187" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#67e8f9">END-TO-END DEV</text>
+  </g>
+
+  <!-- Card 2: Shipped Products -->
+  <g transform="translate(305, 6)">
+    <rect width="285" height="218" rx="16" fill="url(#cardSurf)" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="24" y="0" width="90" height="3" rx="1.5" fill="url(#coralLine)"/>
+    <circle cx="32" cy="36" r="5" fill="#fb923c">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="48" y="40" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#fb923c">PRODUCTION</text>
+    <text x="24" y="88" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#f8fafc">4 Live Web Apps</text>
+    <text x="24" y="122" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#94a3b8">Abdul Nai • Glimpz Studio India</text>
+    <text x="24" y="144" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#94a3b8">Utkal Krushi AI • Shree Ram Events</text>
+    <rect x="24" y="170" width="142" height="26" rx="6" fill="#431407" stroke="#c2410c" stroke-width="1"/>
+    <text x="95" y="187" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#fdba74">VERCEL DEPLOYED</text>
+  </g>
+
+  <!-- Card 3: Experience & Education -->
+  <g transform="translate(610, 6)">
+    <rect width="285" height="218" rx="16" fill="url(#cardSurf)" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="24" y="0" width="90" height="3" rx="1.5" fill="url(#cyanLine)"/>
+    <circle cx="32" cy="36" r="5" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.9s" repeatCount="indefinite"/>
+    </circle>
+    <text x="48" y="40" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#38bdf8">EXPERIENCE</text>
+    <text x="24" y="88" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#f8fafc">MERN &amp; CSE '28</text>
+    <text x="24" y="122" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#94a3b8">MERN Stack Intern @ Skill Nexis</text>
+    <text x="24" y="144" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#94a3b8">B.Tech CSE @ ITER, SOA University</text>
+    <rect x="24" y="170" width="150" height="26" rx="6" fill="#082f49" stroke="#0e7490" stroke-width="1"/>
+    <text x="99" y="187" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#7dd3fc">SIH 2025 NOMINEE</text>
+  </g>
+
+  <!-- Card 4: National Honor & NGO -->
+  <g transform="translate(915, 6)">
+    <rect width="285" height="218" rx="16" fill="url(#cardSurf)" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="24" y="0" width="90" height="3" rx="1.5" fill="url(#coralLine)"/>
+    <circle cx="32" cy="36" r="5" fill="#f59e0b">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="48" y="40" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#fbbf24">RECOGNITION</text>
+    <text x="24" y="88" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="23" font-weight="800" fill="#f8fafc">National Award</text>
+    <text x="24" y="122" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#94a3b8">President of India Award (2015)</text>
+    <text x="24" y="144" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="13.5" fill="#94a3b8">Founder, Animesh Foundation (NGO)</text>
+    <rect x="24" y="170" width="152" height="26" rx="6" fill="#431407" stroke="#c2410c" stroke-width="1"/>
+    <text x="100" y="187" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#fcd34d">30+ ODIA FILMS</text>
+  </g>
+</svg>

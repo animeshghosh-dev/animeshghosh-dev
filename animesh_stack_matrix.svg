@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Animesh Ghosh Tech Stack Matrix">
+  <title>Animesh Ghosh — Tech Stack Architecture</title>
+  <defs>
+    <linearGradient id="panelBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#060913"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="246" rx="18" fill="url(#panelBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Column Dividers -->
+  <line x1="300" y1="24" x2="300" y2="226" stroke="#1e293b" stroke-width="1"/>
+  <line x1="600" y1="24" x2="600" y2="226" stroke="#1e293b" stroke-width="1"/>
+  <line x1="900" y1="24" x2="900" y2="226" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- COL 1: LANGUAGES -->
+  <g transform="translate(26, 28)">
+    <text x="0" y="14" font-family="monospace" font-size="11" font-weight="800" letter-spacing="1.6" fill="#22d3ee">LANGUAGES</text>
+    <line x1="0" y1="26" x2="248" y2="26" stroke="#1e293b"/>
+    <g font-family="monospace" font-size="12" font-weight="700">
+      <rect x="0" y="42" width="116" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="58" y="62" text-anchor="middle" fill="#f8fafc">Java</text>
+      <rect x="128" y="42" width="120" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="188" y="62" text-anchor="middle" fill="#22d3ee">Python</text>
+      <rect x="0" y="84" width="152" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="76" y="104" text-anchor="middle" fill="#fb923c">JavaScript (ES6+)</text>
+      <rect x="164" y="84" width="84" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="206" y="104" text-anchor="middle" fill="#f8fafc">C</text>
+      <rect x="0" y="126" width="116" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="58" y="146" text-anchor="middle" fill="#38bdf8">SQL</text>
+      <rect x="128" y="126" width="120" height="32" rx="7" fill="#082f49" stroke="#0e7490"/><text x="188" y="146" text-anchor="middle" fill="#67e8f9">DSA &amp; OOP</text>
+    </g>
+    <text x="0" y="192" font-family="monospace" font-size="10.5" fill="#64748b">Core CS: DBMS • OS • Networks</text>
+  </g>
+
+  <!-- COL 2: FRONTEND -->
+  <g transform="translate(326, 28)">
+    <text x="0" y="14" font-family="monospace" font-size="11" font-weight="800" letter-spacing="1.6" fill="#fb923c">FRONTEND</text>
+    <line x1="0" y1="26" x2="248" y2="26" stroke="#1e293b"/>
+    <g font-family="monospace" font-size="12" font-weight="700">
+      <rect x="0" y="42" width="118" height="32" rx="7" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/><text x="59" y="62" text-anchor="middle" fill="#f8fafc">Next.js</text>
+      <rect x="130" y="42" width="118" height="32" rx="7" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/><text x="189" y="62" text-anchor="middle" fill="#22d3ee">React.js</text>
+      <rect x="0" y="84" width="144" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="72" y="104" text-anchor="middle" fill="#38bdf8">Tailwind CSS</text>
+      <rect x="156" y="84" width="92" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="202" y="104" text-anchor="middle" fill="#f8fafc">HTML5</text>
+      <rect x="0" y="126" width="118" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="59" y="146" text-anchor="middle" fill="#f8fafc">CSS3</text>
+      <rect x="130" y="126" width="118" height="32" rx="7" fill="#431407" stroke="#c2410c"/><text x="189" y="146" text-anchor="middle" fill="#fdba74">Responsive UI</text>
+    </g>
+    <text x="0" y="192" font-family="monospace" font-size="10.5" fill="#64748b">SSR • App Router • Mobile-First</text>
+  </g>
+
+  <!-- COL 3: BACKEND & INTEGRATIONS -->
+  <g transform="translate(626, 28)">
+    <text x="0" y="14" font-family="monospace" font-size="11" font-weight="800" letter-spacing="1.6" fill="#22d3ee">BACKEND &amp; AI</text>
+    <line x1="0" y1="26" x2="248" y2="26" stroke="#1e293b"/>
+    <g font-family="monospace" font-size="12" font-weight="700">
+      <rect x="0" y="42" width="118" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="59" y="62" text-anchor="middle" fill="#a3e635">Node.js</text>
+      <rect x="130" y="42" width="118" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="189" y="62" text-anchor="middle" fill="#f8fafc">Express.js</text>
+      <rect x="0" y="84" width="118" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="59" y="104" text-anchor="middle" fill="#34d399">Django</text>
+      <rect x="130" y="84" width="118" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="189" y="104" text-anchor="middle" fill="#22d3ee">REST APIs</text>
+      <rect x="0" y="126" width="118" height="32" rx="7" fill="#082f49" stroke="#0e7490"/><text x="59" y="146" text-anchor="middle" fill="#67e8f9">Gemini API</text>
+      <rect x="130" y="126" width="118" height="32" rx="7" fill="#431407" stroke="#c2410c"/><text x="189" y="146" text-anchor="middle" fill="#fdba74">Razorpay</text>
+    </g>
+    <text x="0" y="192" font-family="monospace" font-size="10.5" fill="#64748b">Webhooks • WhatsApp Cloud API</text>
+  </g>
+
+  <!-- COL 4: DATA & DEVOPS -->
+  <g transform="translate(926, 28)">
+    <text x="0" y="14" font-family="monospace" font-size="11" font-weight="800" letter-spacing="1.6" fill="#fb923c">DATA &amp; INFRA</text>
+    <line x1="0" y1="26" x2="248" y2="26" stroke="#1e293b"/>
+    <g font-family="monospace" font-size="12" font-weight="700">
+      <rect x="0" y="42" width="118" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="59" y="62" text-anchor="middle" fill="#34d399">Supabase</text>
+      <rect x="130" y="42" width="118" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="189" y="62" text-anchor="middle" fill="#a3e635">MongoDB</text>
+      <rect x="0" y="84" width="132" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="66" y="104" text-anchor="middle" fill="#38bdf8">PostgreSQL</text>
+      <rect x="144" y="84" width="104" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="196" y="104" text-anchor="middle" fill="#f8fafc">Docker</text>
+      <rect x="0" y="126" width="118" height="32" rx="7" fill="#0f172a" stroke="#334155"/><text x="59" y="146" text-anchor="middle" fill="#f8fafc">Git &amp; Linux</text>
+      <rect x="130" y="126" width="118" height="32" rx="7" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5"/><text x="189" y="146" text-anchor="middle" fill="#22d3ee">Vercel</text>
+    </g>
+    <text x="0" y="192" font-family="monospace" font-size="10.5" fill="#64748b">SQLite • Postman • Google Sheets API</text>
+  </g>
+</svg>
