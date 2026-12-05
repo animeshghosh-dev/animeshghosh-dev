@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="258" height="38" viewBox="0 0 258 38" role="img" aria-label="Email">
+  <rect x="1" y="1" width="256" height="36" rx="18" fill="#0e0c21" stroke="#fbbf24" stroke-width="1.5"/>
+  <rect x="14" y="11" width="18" height="15" rx="3" fill="none" stroke="#fbbf24" stroke-width="1.6"/>
+  <path d="M15 12.5 L23 19.5 L31 12.5" fill="none" stroke="#fbbf24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="41" y="23" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#faf8f4">animeshghosh.tech@gmail.com</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Animesh Ghosh Footer">
+  <rect x="2" y="2" width="1196" height="106" rx="16" fill="#13102d" stroke="#2a2559" stroke-width="1.5"/>
+  <path d="M 30 76 H 420 L 438 58 L 454 92 L 470 66 L 482 76 H 1170" fill="none" stroke="#2a2559" stroke-width="1.5"/>
+  <path d="M 30 76 H 420 L 438 58 L 454 92 L 470 66 L 482 76 H 1170" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="180 1100" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="1280" to="0" dur="3.6s" repeatCount="indefinite"/>
+  </path>
+  <text x="600" y="38" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="16" font-weight="700" letter-spacing="2.5" fill="#faf8f4">ANIMESH GHOSH  •  FULL-STACK &amp; AI ENGINEER</text>
+  <text x="600" y="59" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#d97706">BHUBANESWAR, ODISHA, INDIA  •  BUILDING FOR PRODUCTION</text>
+</svg>
