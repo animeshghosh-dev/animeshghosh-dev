@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/animeshghosh05"><picture><source media="(prefers-color-scheme: dark)" srcset="./btn_linkedin_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./btn_linkedin_light.svg" /><img src="./btn_linkedin_light.svg" height="38" alt="LinkedIn" /></picture></a>&nbsp;&nbsp;<a href="mailto:animeshghosh.tech@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./btn_email_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./btn_email_light.svg" /><img src="./btn_email_light.svg" height="38" alt="Email" /></picture></a>&nbsp;&nbsp;<a href="https://abdulnai.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./btn_live_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./btn_live_light.svg" /><img src="./btn_live_light.svg" height="38" alt="Abdul Nai Live" /></picture></a>
+  <a href="https://www.linkedin.com/in/animeshghosh05"><picture><source media="(prefers-color-scheme: dark)" srcset="./btn_linkedin_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./btn_linkedin_light.svg" /><img src="./btn_linkedin_light.svg" height="38" alt="LinkedIn" /></picture></a>&nbsp;&nbsp;<a href="mailto:animeshghosh.tech@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./btn_email_dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./btn_email_light.svg" /><img src="./btn_email_light.svg" height="38" alt="Email" /></picture></a>&nbsp;&nbsp;
 </p>
 
 <br>
