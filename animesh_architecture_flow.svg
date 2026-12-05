@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Animesh Ghosh Animated System Architecture Pipeline">
+  <title>Live Full-Stack &amp; AI System Architecture</title>
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="100%" stop-color="#0b1120"/>
+    </linearGradient>
+
+    <pattern id="archDots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#334155" opacity="0.5"/>
+    </pattern>
+
+    <filter id="pktGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="296" rx="18" fill="url(#archBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="296" rx="18" fill="url(#archDots)"/>
+
+  <!-- Header Label -->
+  <text x="34" y="34" font-family="monospace" font-size="11" font-weight="800" letter-spacing="1.8" fill="#22d3ee">LIVE PRODUCTION ARCHITECTURE // HOW I ENGINEER &amp; SHIP</text>
+  <text x="1166" y="34" text-anchor="end" font-family="monospace" font-size="10.5" fill="#10b981">● EDGE LATENCY ~24ms</text>
+
+  <!-- Animated Connecting Buses -->
+  <!-- Bus 1: Frontend -> API -->
+  <path id="bus1" d="M 294 162 C 335 162, 335 162, 376 162" fill="none" stroke="#1e293b" stroke-width="3"/>
+  <path d="M 294 162 H 376" fill="none" stroke="#22d3ee" stroke-width="1.5" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Bus 2: API -> AI & Webhooks (Top) -->
+  <path id="bus2" d="M 656 142 C 708 142, 708 106, 760 106" fill="none" stroke="#1e293b" stroke-width="3"/>
+  <path d="M 656 142 C 708 142, 708 106, 760 106" fill="none" stroke="#fb923c" stroke-width="1.5" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.1s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Bus 3: API -> Data & Edge (Bottom) -->
+  <path id="bus3" d="M 656 182 C 708 182, 708 218, 760 218" fill="none" stroke="#1e293b" stroke-width="3"/>
+  <path d="M 656 182 C 708 182, 708 218, 760 218" fill="none" stroke="#10b981" stroke-width="1.5" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1.2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Bus 4: Feedback Loop Return -->
+  <path d="M 1030 218 C 1095 218, 1095 268, 600 268 C 160 268, 160 245, 160 228" fill="none" stroke="#334155" stroke-width="1.2" stroke-dasharray="4 6"/>
+
+  <!-- STAGE 01: CLIENT EDGE -->
+  <g transform="translate(34, 86)">
+    <rect width="260" height="142" rx="14" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="18" y="0" width="84" height="3" rx="1.5" fill="#22d3ee"/>
+    <circle cx="22" cy="26" r="4.5" fill="#22d3ee">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="30" font-family="monospace" font-size="10.5" font-weight="700" fill="#22d3ee">01 // CLIENT EDGE</text>
+    <text x="20" y="62" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="800" fill="#f8fafc">Responsive UI</text>
+    <text x="20" y="88" font-family="monospace" font-size="11.5" fill="#94a3b8">Next.js • React.js</text>
+    <text x="20" y="106" font-family="monospace" font-size="11.5" fill="#94a3b8">Tailwind CSS • HTML5/CSS3</text>
+    <text x="20" y="127" font-family="monospace" font-size="10" fill="#38bdf8">Mobile-First &amp; SSR Ready</text>
+  </g>
+
+  <!-- STAGE 02: API & WEBHOOK ENGINE -->
+  <g transform="translate(376, 86)">
+    <rect width="280" height="142" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="18" y="0" width="96" height="3" rx="1.5" fill="#38bdf8"/>
+    <circle cx="22" cy="26" r="4.5" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="30" font-family="monospace" font-size="10.5" font-weight="700" fill="#38bdf8">02 // CORE BACKEND</text>
+    <text x="20" y="62" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="19" font-weight="800" fill="#f8fafc">API &amp; Webhook Engine</text>
+    <text x="20" y="88" font-family="monospace" font-size="11.5" fill="#94a3b8">Node.js • Express • Django</text>
+    <text x="20" y="106" font-family="monospace" font-size="11.5" fill="#94a3b8">Python • Java • REST APIs</text>
+    <text x="20" y="127" font-family="monospace" font-size="10" fill="#10b981">✓ Signature &amp; Auth Verified</text>
+  </g>
+
+  <!-- STAGE 03A: AI & INTEGRATIONS -->
+  <g transform="translate(760, 58)">
+    <rect width="404" height="92" rx="12" fill="#0f172a" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="18" y="0" width="90" height="3" rx="1.5" fill="#fb923c"/>
+    <circle cx="22" cy="24" r="4.5" fill="#fb923c">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.7s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="28" font-family="monospace" font-size="10.5" font-weight="700" fill="#fb923c">03A // AI, PAYMENTS &amp; MESSAGING</text>
+    <text x="20" y="54" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16.5" font-weight="800" fill="#f8fafc">Gemini API • Razorpay • WhatsApp Cloud</text>
+    <text x="20" y="75" font-family="monospace" font-size="10.5" fill="#94a3b8">Web3Forms • Google Sheets API • Automated Alerts</text>
+  </g>
+
+  <!-- STAGE 03B: DATA & CLOUD -->
+  <g transform="translate(760, 172)">
+    <rect width="404" height="92" rx="12" fill="#0f172a" stroke="#10b981" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="18" y="0" width="90" height="3" rx="1.5" fill="#10b981"/>
+    <circle cx="22" cy="24" r="4.5" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="36" y="28" font-family="monospace" font-size="10.5" font-weight="700" fill="#10b981">03B // PERSISTENCE &amp; DEPLOYMENT</text>
+    <text x="20" y="54" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="16.5" font-weight="800" fill="#f8fafc">Supabase • MongoDB • PostgreSQL • Vercel</text>
+    <text x="20" y="75" font-family="monospace" font-size="10.5" fill="#94a3b8">SQLite • Docker • Git/GitHub • Linux (Bash)</text>
+  </g>
+
+  <!-- MOVING GLOWING DATA PACKETS -->
+  <circle r="4.5" fill="#22d3ee" filter="url(#pktGlow)">
+    <animateMotion dur="1.4s" repeatCount="indefinite" path="M 294 162 H 376"/>
+  </circle>
+  <circle r="4.5" fill="#fb923c" filter="url(#pktGlow)">
+    <animateMotion dur="1.6s" begin="0.4s" repeatCount="indefinite" path="M 656 142 C 708 142, 708 106, 760 106"/>
+  </circle>
+  <circle r="4.5" fill="#10b981" filter="url(#pktGlow)">
+    <animateMotion dur="1.7s" begin="0.8s" repeatCount="indefinite" path="M 656 182 C 708 182, 708 218, 760 218"/>
+  </circle>
+  <circle r="3.5" fill="#38bdf8" filter="url(#pktGlow)">
+    <animateMotion dur="4.2s" repeatCount="indefinite" path="M 1030 218 C 1095 218, 1095 268, 600 268 C 160 268, 160 245, 160 228"/>
+  </circle>
+</svg>
